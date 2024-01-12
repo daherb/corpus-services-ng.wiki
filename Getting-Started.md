@@ -1,0 +1,1 @@
+To get started with corpus-services-ng you can download the most recent releases (the file called `Build`). It contains an executable jar file that can be run e.g. with `java -jar corpus-services-ng-1.0.jar`
